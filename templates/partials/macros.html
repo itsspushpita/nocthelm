@@ -1,0 +1,29 @@
+<!-- Shared inline SVG and navigation macros. -->
+{% macro logo() -%}
+<a class="logo" href="/" aria-label="Nocthelm home">
+  <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="">
+  <span class="logo-text">NOCTHELM</span>
+</a>
+{%- endmacro %}
+
+{% macro arrow_right() -%}
+<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+{%- endmacro %}
+
+{% macro arrow_ne() -%}
+<svg class="arrow-ne" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+{%- endmacro %}
+
+{% macro shield() -%}
+<svg class="shield-icon" viewBox="0 0 14 15" aria-hidden="true"><path d="M7 1 12.5 3v4.3c0 3.3-2.2 5.6-5.5 6.7C3.7 12.9 1.5 10.6 1.5 7.3V3L7 1Z"/></svg>
+{%- endmacro %}
+
+{% macro nav_links() -%}
+<nav class="nav-links" aria-label="Primary">
+  <a href="/platform">PLATFORM</a>
+  <a href="/#capabilities">CAPABILITIES</a>
+  <a href="/#intelligence">INTELLIGENCE</a>
+  <a href="/#sectors">SECTORS</a>
+  <a href="/#contact">BRIEFINGS</a>
+</nav>
+{%- endmacro %}

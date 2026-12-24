@@ -1,0 +1,12 @@
+<!-- Platform page navigation. -->
+{% from "partials/macros.html" import logo, nav_links, arrow_right %}
+<header class="site-nav platform-nav">
+  <div class="container nav-inner">
+    {{ logo() }}
+    {{ nav_links() }}
+    <div class="nav-actions">
+      <a class="nav-login" href="/platform">Console Login</a>
+      <a class="btn btn-primary btn-sm" href="/#contact">Book Live Demo {{ arrow_right() }}</a>
+    </div>
+  </div>
+</header>

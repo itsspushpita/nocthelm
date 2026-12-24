@@ -1,0 +1,11 @@
+<!-- Verified standards compliance strip. -->
+{% from "partials/macros.html" import shield %}
+<section class="standards" aria-label="Verified standards">
+  <div class="container standards-inner">
+    <span class="standards-heading mono">VERIFIED STANDARDS</span>
+    {% set items = ["ISO / IEC 27001", "SOC 2 TYPE II", "NIST CSF 2.0", "FEDRAMP HIGH", "CISA ALIGNED", "NIS2 READY"] %}
+    {% for item in items %}
+    <span class="standard mono">{{ shield() }}{{ item }}</span>
+    {% endfor %}
+  </div>
+</section>

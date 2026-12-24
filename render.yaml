@@ -1,0 +1,7 @@
+# Render Blueprint for the Nocthelm Flask site.
+services:
+  - type: web
+    name: nocthelm
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT

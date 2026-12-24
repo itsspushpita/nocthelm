@@ -1,0 +1,21 @@
+<!-- Landing page composition in design order. -->
+{% extends "base.html" %}
+{% block title %}Nocthelm — Sovereign Cyber Defense{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">{% endblock %}
+{% block body_attrs %}data-feedback="{{ 'true' if success or errors else 'false' }}"{% endblock %}
+{% block content %}
+  {% include "partials/landing/nav.html" %}
+  {% include "partials/landing/hero.html" %}
+  {% include "partials/landing/stats.html" %}
+  {% include "partials/landing/mandate.html" %}
+  {% include "partials/landing/standards.html" %}
+  {% include "partials/landing/capabilities.html" %}
+  {% include "partials/landing/planes.html" %}
+  {% include "partials/landing/sectors.html" %}
+  {% include "partials/landing/human_intelligence.html" %}
+  {% include "partials/landing/threat_intelligence.html" %}
+  <div class="contact-footer-wrap">
+    {% include "partials/landing/contact.html" %}
+    {% include "partials/landing/footer.html" %}
+  </div>
+{% endblock %}

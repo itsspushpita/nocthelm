@@ -1,0 +1,13 @@
+<!-- Platform page composition in design order. -->
+{% extends "base.html" %}
+{% block title %}Nocthelm — Platform &amp; Threat Console{% endblock %}
+{% block styles %}<link rel="stylesheet" href="{{ url_for('static', filename='css/platform.css') }}">{% endblock %}
+{% block content %}
+  {% include "partials/platform/nav.html" %}
+  {% include "partials/platform/hero.html" %}
+  {% include "partials/platform/console_dashboard.html" %}
+  {% include "partials/platform/deployment_pipeline.html" %}
+  {% include "partials/platform/regional_enclaves.html" %}
+  {% include "partials/platform/quote.html" %}
+  {% include "partials/platform/cta.html" %}
+{% endblock %}

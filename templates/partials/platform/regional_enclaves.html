@@ -1,0 +1,27 @@
+<!-- Regional data-sovereignty enclaves. -->
+<section class="enclaves" aria-labelledby="enclaves-title">
+  <div class="container">
+    <div class="enclaves-head">
+      <div>
+        <div class="section-label">02 &nbsp;//&nbsp; DATA SOVEREIGNTY</div>
+        <h2 id="enclaves-title" class="section-title enclaves-title">Dedicated regional enclaves.</h2>
+      </div>
+      <p class="enclaves-intro">Customer telemetry never crosses jurisdictional borders.<br>Customer-managed HSM keys enforced across every cluster.</p>
+    </div>
+    <div class="enclaves-grid">
+      {% set regions = [
+        ("CH-ZURICH-1", "2.1 ms", "Zurich, Switzerland", "FINMA · ISO 27001"),
+        ("EU-FRANKFURT-2", "3.4 ms", "Frankfurt, Germany", "BSI C5 · GDPR"),
+        ("US-VIRGINIA-1", "4.0 ms", "Ashburn, United States", "FedRAMP High · SOC 2"),
+        ("SG-EAST-1", "5.2 ms", "Singapore", "MAS TRM · MTCS T3")
+      ] %}
+      {% for code, latency, city, compliance in regions %}
+      <article class="enclave-card">
+        <div class="enclave-top"><span class="mono"><span class="dot"></span>{{ code }}</span><span class="mono muted">{{ latency }}</span></div>
+        <h3>{{ city }}</h3>
+        <p class="mono">{{ compliance }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
