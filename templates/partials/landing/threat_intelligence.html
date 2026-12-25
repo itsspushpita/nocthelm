@@ -4,32 +4,32 @@
   <div class="container">
     <div class="intel-head">
       <div>
-        <div class="section-label">05 &nbsp;//&nbsp; THREAT INTELLIGENCE</div>
-        <h2 class="section-title intel-title">Field briefings &amp; advisories.</h2>
+        <div class="section-label">05 &nbsp;//&nbsp; Threat intelligence</div>
+        <h2 class="section-title intel-title">Field briefings &amp; advisories</h2>
       </div>
-      <a class="btn" href="#">Subscribe to Feed</a>
+      <a class="btn" href="#">Subscribe to feed</a>
     </div>
     <div class="intel-grid">
       <article class="intel-feature">
         <div class="intel-feature-body">
           <div class="intel-feature-meta">
-            <span class="intel-badge critical mono">CRITICAL</span>
-            <span class="mono muted">Q4 2026 REPORT &nbsp;·&nbsp; 12 MIN READ</span>
+            <span class="tag critical">Critical</span>
+            <span class="mono muted">Q4 2026 report &nbsp;·&nbsp; 12 min read</span>
           </div>
-          <h3>Anatomy of Autonomous Supply-Chain<br>Intrusions in CI/CD Pipelines</h3>
+          <h3>Anatomy of autonomous supply-chain<br>intrusions in CI/CD pipelines</h3>
           <p>Telemetry reconstruction from 140 compromised build environments revealing how ephemeral signing keys are targeted.</p>
         </div>
       </article>
       <div class="intel-feed">
         {% set articles = [
-          ("ADVISORY", "DEC 18, 2026  ·  6 MIN", "Post-Quantum Key Migration Playbook for Financial Clearing Houses", "Practical transition timelines from RSA-4096 to ML-KEM across legacy settlement rails."),
-          ("RESEARCH", "DEC 04, 2026  ·  9 MIN", "Mapping Encrypted C2 Beacons Inside QUIC & HTTP/3 Traffic", "Behavioral entropy markers that isolate covert command channels without TLS decryption."),
-          ("BRIEFING", "NOV 21, 2026  ·  5 MIN", "NIS2 Board Compliance: Incident Reporting Under 24-Hour Mandates", "Structuring executive escalation chains and forensic evidence logs ahead of audits.")
+          ("Advisory", "Dec 18, 2026  ·  6 min", "Post-Quantum Key Migration Playbook for Financial Clearing Houses", "Practical transition timelines from RSA-4096 to ML-KEM across legacy settlement rails."),
+          ("Research", "Dec 04, 2026  ·  9 min", "Mapping Encrypted C2 Beacons Inside QUIC & HTTP/3 Traffic", "Behavioral entropy markers that isolate covert command channels without TLS decryption."),
+          ("Briefing", "Nov 21, 2026  ·  5 min", "NIS2 Board Compliance: Incident Reporting Under 24-Hour Mandates", "Structuring executive escalation chains and forensic evidence logs ahead of audits.")
         ] %}
         {% for kind, meta, title, desc in articles %}
         <a class="intel-item" href="#">
           <div class="intel-item-top">
-            <span class="intel-item-meta"><span class="pill intel-badge-pill mono">{{ kind }}</span><span class="mono muted">{{ meta }}</span></span>
+            <span class="intel-item-meta"><span class="tag">{{ kind }}</span><span class="mono muted">{{ meta }}</span></span>
             {{ arrow_ne() }}
           </div>
           <h3>{{ title }}</h3>

@@ -3,13 +3,13 @@
 <section class="contact" id="contact">
   <div class="container contact-grid">
     <div class="contact-copy">
-      <div class="section-label">06 &nbsp;//&nbsp; SECURE CHANNEL</div>
-      <h2 class="section-title contact-title">INITIATE A<br>CONFIDENTIAL<br>BRIEFING.</h2>
+      <div class="section-label">06 &nbsp;//&nbsp; Secure channel</div>
+      <h2 class="section-title contact-title">Initiate a<br>confidential<br>briefing</h2>
       <p class="contact-body">Direct encrypted routing to our Zurich and Virginia principal<br>architects. NDA executed prior to architecture review.</p>
       <div class="contact-channels">
-        <span class="mono contact-channel-label">ENCRYPTED MAIL</span>
+        <span class="contact-channel-label">Encrypted mail</span>
         <span class="contact-channel-value">briefings@nocthelm.sec</span>
-        <span class="mono contact-channel-label">24/7 INCIDENT HOTLINE</span>
+        <span class="contact-channel-label">24/7 incident hotline</span>
         <span class="contact-channel-value">+41 44 580 22 90</span>
       </div>
     </div>
@@ -17,40 +17,40 @@
       <input type="hidden" name="scope" value="{{ values.scope }}">
       <div class="form-row">
         <div class="field">
-          <label for="full-name" class="mono">FULL NAME</label>
+          <label for="full-name">Full name</label>
           <input id="full-name" name="full_name" type="text" placeholder="Dr. Henrik Lindholm" value="{{ values.full_name }}">
           {% if errors.full_name %}<span class="field-error">{{ errors.full_name }}</span>{% endif %}
         </div>
         <div class="field">
-          <label for="corporate-email" class="mono">CORPORATE EMAIL</label>
+          <label for="corporate-email">Corporate email</label>
           <input id="corporate-email" name="email" type="email" placeholder="h.lindholm@enterprise.com" value="{{ values.email }}">
           {% if errors.email %}<span class="field-error">{{ errors.email }}</span>{% endif %}
         </div>
       </div>
       <div class="field">
-        <label for="organization" class="mono">ORGANIZATION &amp; DOMAIN</label>
+        <label for="organization">Organization &amp; domain</label>
         <input id="organization" name="organization" type="text" placeholder="Nordic Clearing Group — Financial Services" value="{{ values.organization }}">
         {% if errors.organization %}<span class="field-error">{{ errors.organization }}</span>{% endif %}
       </div>
       <div class="field">
-        <span class="mono field-label">ENGAGEMENT SCOPE</span>
+        <span class="field-label">Engagement scope</span>
         <div class="scope-pills">
-          {% set scopes = ["Autonomous SOC", "Zero-Trust Audit", "Red Teaming", "Incident Retainer"] %}
+          {% set scopes = ["Autonomous SOC", "Zero-trust audit", "Red teaming", "Incident retainer"] %}
           {% for scope in scopes %}
           <button type="button" class="scope-pill{% if values.scope == scope %} active{% endif %}" data-scope="{{ scope }}" aria-pressed="{{ 'true' if values.scope == scope else 'false' }}">{{ scope }}</button>
           {% endfor %}
         </div>
       </div>
       <div class="field">
-        <label for="summary" class="mono">BRIEFING SUMMARY</label>
+        <label for="summary">Briefing summary</label>
         <textarea id="summary" name="summary" placeholder="Outline environment scale, timeline, or active advisory needs...">{{ values.summary }}</textarea>
         {% if errors.summary %}<span class="field-error">{{ errors.summary }}</span>{% endif %}
       </div>
       {% if success %}<p class="form-success" role="status">Encrypted brief received. Our architects will respond through the secure channel.</p>{% endif %}
-      {% if errors %}<p class="form-error" role="alert">Please complete the highlighted fields.</p>{% endif %}
+      {% if errors %}<p class="form-error" role="alert">Please complete the highlighted fields</p>{% endif %}
       <div class="form-foot">
-        <span class="mono form-security">END-TO-END TLS 1.3 &nbsp;·&nbsp; ZERO DATA RETENTION</span>
-        <button class="btn btn-primary form-submit" type="submit">Transmit Encrypted Brief {{ arrow_right() }}</button>
+        <span class="mono form-security">End-to-end TLS 1.3 &nbsp;·&nbsp; Zero data retention</span>
+        <button class="btn btn-primary form-submit" type="submit">Transmit encrypted brief {{ arrow_right() }}</button>
       </div>
     </form>
   </div>

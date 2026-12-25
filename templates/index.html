@@ -2,7 +2,7 @@
 {% extends "base.html" %}
 {% block title %}Nocthelm — Sovereign Cyber Defense{% endblock %}
 {% block styles %}<link rel="stylesheet" href="{{ url_for('static', filename='css/landing.css') }}">{% endblock %}
-{% block body_attrs %}data-feedback="{{ 'true' if success or errors else 'false' }}"{% endblock %}
+{% block body_attrs %}class="landing-page" data-feedback="{{ 'true' if success or errors else 'false' }}"{% endblock %}
 {% block content %}
   {% include "partials/landing/nav.html" %}
   {% include "partials/landing/hero.html" %}

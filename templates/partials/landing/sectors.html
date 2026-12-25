@@ -4,25 +4,25 @@
   <div class="container">
     <div class="sectors-head">
       <div>
-        <div class="section-label">03 &nbsp;//&nbsp; SECTOR COVERAGE</div>
-        <h2 class="section-title sectors-title">Protecting high-consequence<br>industries worldwide.</h2>
+        <div class="section-label">03 &nbsp;//&nbsp; Sector coverage</div>
+        <h2 class="section-title sectors-title">Protecting high-consequence<br>industries worldwide</h2>
       </div>
-      <a class="btn" href="#">All Industry Briefs</a>
+      <a class="btn" href="#">All industry briefs</a>
     </div>
     <div class="sector-list">
       {% set rows = [
-        ("01", "Critical Infrastructure", "OT/ICS telemetry and air-gap protection for energy grids, rail, and water utilities.", "ENERGY · OT/SCADA"),
-        ("02", "Financial Clearing", "Sub-millisecond fraud containment and cryptographic settlement defense for Tier-1 banks.", "BANKING · FINTECH"),
-        ("03", "Defense & Aerospace", "Classified enclave hardening, supply-chain attestation, and sovereign SOC operations.", "SOVEREIGN · ITAR"),
-        ("04", "Healthcare Networks", "Ransomware blast-radius isolation safeguarding clinical imaging and patient telemetry.", "HIPAA · CLINICAL"),
-        ("05", "Hyperscale Cloud", "Multi-region Kubernetes posture defense and real-time CI/CD artifact verification.", "SAAS · DEVOPS")
+        ("01", "Critical Infrastructure", "OT/ICS telemetry and air-gap protection for energy grids, rail, and water utilities.", "Energy · OT/SCADA"),
+        ("02", "Financial Clearing", "Sub-millisecond fraud containment and cryptographic settlement defense for Tier-1 banks.", "Banking · Fintech"),
+        ("03", "Defense & Aerospace", "Classified enclave hardening, supply-chain attestation, and sovereign SOC operations.", "Sovereign · ITAR"),
+        ("04", "Healthcare Networks", "Ransomware blast-radius isolation safeguarding clinical imaging and patient telemetry.", "HIPAA · Clinical"),
+        ("05", "Hyperscale Cloud", "Multi-region Kubernetes posture defense and real-time CI/CD artifact verification.", "SaaS · DevOps")
       ] %}
       {% for num, name, desc, tag in rows %}
       <a class="sector-row{% if num == '02' %} active{% endif %}" href="#">
         <span class="sector-num mono">{{ num }}</span>
         <span class="sector-name">{{ name }}</span>
         <span class="sector-desc">{{ desc }}</span>
-        <span class="pill sector-tag">{{ tag }}</span>
+        <span class="tag sector-tag">{{ tag }}</span>
         <span class="sector-arrow">{{ arrow_ne() }}</span>
       </a>
       {% endfor %}
