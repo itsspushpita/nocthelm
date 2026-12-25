@@ -1,9 +1,9 @@
-<!-- Verified standards compliance strip. -->
+<!-- Illustrative fictional standards strip. -->
 {% from "partials/macros.html" import shield %}
-<section class="standards" aria-label="Verified standards">
+<section class="standards" aria-label="Illustrative fictional standards">
   <div class="container standards-inner">
-    <span class="standards-heading mono">Verified standards</span>
-    {% set items = ["ISO / IEC 27001", "SOC 2 Type II", "NIST CSF 2.0", "FedRAMP High", "CISA aligned", "NIS2 ready"] %}
+    <span class="standards-heading mono">Illustrative standards (fictional)</span>
+    {% set items = ["Demo control standard", "Demo assurance tier", "Demo risk framework", "Demo cloud baseline", "Demo advisory alignment", "Demo readiness label"] %}
     {% for item in items %}
     <span class="standard">{{ shield() }}{{ item }}</span>
     {% endfor %}

@@ -4,8 +4,8 @@
   <div class="container">
     <div class="intel-head">
       <div>
-        <div class="section-label">05 &nbsp;//&nbsp; Threat intelligence</div>
-        <h2 class="section-title intel-title">Field briefings &amp; advisories</h2>
+        <div class="section-label">05 &nbsp;//&nbsp; Fictional briefings</div>
+        <h2 class="section-title intel-title">Fictional briefings &amp; advisories</h2>
       </div>
       <a class="btn" href="#">Subscribe to feed</a>
     </div>
@@ -13,8 +13,8 @@
       <article class="intel-feature">
         <div class="intel-feature-body">
           <div class="intel-feature-meta">
-            <span class="tag critical">Critical</span>
-            <span class="mono muted">Q4 2026 report &nbsp;·&nbsp; 12 min read</span>
+            <span class="tag critical">Fictional</span>
+            <span class="mono muted">Illustrative report &nbsp;·&nbsp; 12 min read</span>
           </div>
           <h3>Anatomy of autonomous supply-chain<br>intrusions in CI/CD pipelines</h3>
           <p>Telemetry reconstruction from 140 compromised build environments revealing how ephemeral signing keys are targeted.</p>
@@ -22,9 +22,9 @@
       </article>
       <div class="intel-feed">
         {% set articles = [
-          ("Advisory", "Dec 18, 2026  ·  6 min", "Post-Quantum Key Migration Playbook for Financial Clearing Houses", "Practical transition timelines from RSA-4096 to ML-KEM across legacy settlement rails."),
-          ("Research", "Dec 04, 2026  ·  9 min", "Mapping Encrypted C2 Beacons Inside QUIC & HTTP/3 Traffic", "Behavioral entropy markers that isolate covert command channels without TLS decryption."),
-          ("Briefing", "Nov 21, 2026  ·  5 min", "NIS2 Board Compliance: Incident Reporting Under 24-Hour Mandates", "Structuring executive escalation chains and forensic evidence logs ahead of audits.")
+          ("Advisory", "Illustrative  ·  6 min", "Post-Quantum Key Migration Playbook for Financial Clearing Houses", "Practical transition timelines from RSA-4096 to ML-KEM across legacy settlement rails."),
+          ("Research", "Illustrative  ·  9 min", "Mapping Covert C2 Beacons Inside QUIC & HTTP/3 Traffic", "Behavioral entropy markers that isolate covert command channels without decrypting traffic."),
+          ("Briefing", "Illustrative  ·  5 min", "Sample Board Compliance: Incident Reporting Under 24-Hour Mandates", "Structuring executive escalation chains and forensic evidence logs ahead of audits.")
         ] %}
         {% for kind, meta, title, desc in articles %}
         <a class="intel-item" href="#">

@@ -3,17 +3,17 @@
   <div class="container">
     <div class="enclaves-head">
       <div>
-        <div class="section-label">02 &nbsp;//&nbsp; Data sovereignty</div>
-        <h2 id="enclaves-title" class="section-title enclaves-title">Dedicated regional enclaves</h2>
+        <div class="section-label">02 &nbsp;//&nbsp; Fictional enclaves</div>
+        <h2 id="enclaves-title" class="section-title enclaves-title">Illustrative regional enclaves</h2>
       </div>
       <p class="enclaves-intro">Customer telemetry never crosses jurisdictional borders.<br>Customer-managed HSM keys enforced across every cluster.</p>
     </div>
     <div class="enclaves-grid">
       {% set regions = [
-        ("CH-Zurich-1", "2.1 ms", "Zurich, Switzerland", "FINMA · ISO 27001"),
-        ("EU-Frankfurt-2", "3.4 ms", "Frankfurt, Germany", "BSI C5 · GDPR"),
-        ("US-Virginia-1", "4.0 ms", "Ashburn, United States", "FedRAMP High · SOC 2"),
-        ("SG-East-1", "5.2 ms", "Singapore", "MAS TRM · MTCS T3")
+        ("CH-Zurich-1", "2.1 ms", "Zurich, Switzerland", "Fictional controls · Demo"),
+        ("EU-Frankfurt-2", "3.4 ms", "Frankfurt, Germany", "Fictional controls · Demo"),
+        ("US-Virginia-1", "4.0 ms", "Ashburn, United States", "Fictional controls · Demo"),
+        ("SG-East-1", "5.2 ms", "Singapore", "Fictional controls · Demo")
       ] %}
       {% for code, latency, city, compliance in regions %}
       <article class="enclave-card">

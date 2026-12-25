@@ -3,5 +3,6 @@ services:
   - type: web
     name: nocthelm
     runtime: python
+    plan: free
     buildCommand: pip install -r requirements.txt
     startCommand: gunicorn app:app --bind 0.0.0.0:$PORT

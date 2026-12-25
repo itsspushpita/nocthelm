@@ -1,16 +1,14 @@
-<!-- Confidential briefing contact section and validated form. -->
+<!-- Demo briefing contact section and validated form. -->
 {% from "partials/macros.html" import arrow_right %}
 <section class="contact" id="contact">
   <div class="container contact-grid">
     <div class="contact-copy">
-      <div class="section-label">06 &nbsp;//&nbsp; Secure channel</div>
-      <h2 class="section-title contact-title">Initiate a<br>confidential<br>briefing</h2>
-      <p class="contact-body">Direct encrypted routing to our Zurich and Virginia principal<br>architects. NDA executed prior to architecture review.</p>
+      <div class="section-label">06 &nbsp;//&nbsp; Demo contact</div>
+      <h2 class="section-title contact-title">Initiate a<br>demo<br>brief</h2>
+      <p class="contact-body">Demo form for a fictional company and student design project.<br>Submitting shows a local confirmation only.</p>
       <div class="contact-channels">
-        <span class="contact-channel-label">Encrypted mail</span>
-        <span class="contact-channel-value">briefings@nocthelm.sec</span>
-        <span class="contact-channel-label">24/7 incident hotline</span>
-        <span class="contact-channel-value">+41 44 580 22 90</span>
+        <span class="contact-channel-label">Demo email</span>
+        <span class="contact-channel-value">briefings@example.com</span>
       </div>
     </div>
     <form class="brief-form" method="post" action="/#contact" novalidate>
@@ -18,18 +16,18 @@
       <div class="form-row">
         <div class="field">
           <label for="full-name">Full name</label>
-          <input id="full-name" name="full_name" type="text" placeholder="Dr. Henrik Lindholm" value="{{ values.full_name }}">
+          <input id="full-name" name="full_name" type="text" placeholder="Example Name" value="{{ values.full_name }}">
           {% if errors.full_name %}<span class="field-error">{{ errors.full_name }}</span>{% endif %}
         </div>
         <div class="field">
           <label for="corporate-email">Corporate email</label>
-          <input id="corporate-email" name="email" type="email" placeholder="h.lindholm@enterprise.com" value="{{ values.email }}">
+          <input id="corporate-email" name="email" type="email" placeholder="name@example.com" value="{{ values.email }}">
           {% if errors.email %}<span class="field-error">{{ errors.email }}</span>{% endif %}
         </div>
       </div>
       <div class="field">
         <label for="organization">Organization &amp; domain</label>
-        <input id="organization" name="organization" type="text" placeholder="Nordic Clearing Group — Financial Services" value="{{ values.organization }}">
+        <input id="organization" name="organization" type="text" placeholder="Example Organization — Domain" value="{{ values.organization }}">
         {% if errors.organization %}<span class="field-error">{{ errors.organization }}</span>{% endif %}
       </div>
       <div class="field">
@@ -43,14 +41,14 @@
       </div>
       <div class="field">
         <label for="summary">Briefing summary</label>
-        <textarea id="summary" name="summary" placeholder="Outline environment scale, timeline, or active advisory needs...">{{ values.summary }}</textarea>
+        <textarea id="summary" name="summary" placeholder="Describe the demo scope...">{{ values.summary }}</textarea>
         {% if errors.summary %}<span class="field-error">{{ errors.summary }}</span>{% endif %}
       </div>
-      {% if success %}<p class="form-success" role="status">Encrypted brief received. Our architects will respond through the secure channel.</p>{% endif %}
+      {% if success %}<p class="form-success" role="status">Demo only: nothing was sent or stored.</p>{% endif %}
       {% if errors %}<p class="form-error" role="alert">Please complete the highlighted fields</p>{% endif %}
       <div class="form-foot">
-        <span class="mono form-security">End-to-end TLS 1.3 &nbsp;·&nbsp; Zero data retention</span>
-        <button class="btn btn-primary form-submit" type="submit">Transmit encrypted brief {{ arrow_right() }}</button>
+        <span class="mono form-security">Fictional demo &nbsp;·&nbsp; No data retained</span>
+        <button class="btn btn-primary form-submit" type="submit">Send demo brief {{ arrow_right() }}</button>
       </div>
     </form>
   </div>

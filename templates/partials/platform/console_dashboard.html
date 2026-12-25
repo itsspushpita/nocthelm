@@ -5,9 +5,9 @@
       <div class="console-bar">
         <div class="console-bar-left">
           <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot blue"></span>
-          <span class="console-host mono">nocthelm-console.ch-zurich-1.internal &nbsp;//&nbsp; Live feed</span>
+          <span class="console-host mono">nocthelm-demo.local &nbsp;//&nbsp; Fictional feed</span>
         </div>
-        <span class="pill console-sync"><span class="dot"></span>Stream sync 12 ms</span>
+        <span class="pill console-sync"><span class="dot"></span>Illustrative sync 12 ms</span>
       </div>
       <div class="console-body">
         <aside class="console-side">
@@ -23,30 +23,30 @@
         <div class="console-main">
           <div class="console-kpis">
             <div class="kpi">
-              <span class="kpi-label">Threats blocked (24 h)</span>
+              <span class="kpi-label">Threats blocked (24 h) · illustrative</span>
               <strong>14,892</strong>
               <span class="kpi-meta accent-text">+12.4% vs 24 h average</span>
             </div>
             <div class="kpi">
-              <span class="kpi-label">Containment latency</span>
+              <span class="kpi-label">Containment latency · illustrative</span>
               <strong>118 ms</strong>
               <span class="kpi-meta cyan-text">SLA &lt; 250 ms</span>
             </div>
             <div class="kpi">
-              <span class="kpi-label">Active incidents</span>
+              <span class="kpi-label">Active incidents · illustrative</span>
               <strong>03</strong>
               <span class="kpi-meta negative-text">2 auto-isolated</span>
             </div>
             <div class="kpi">
-              <span class="kpi-label">Posture integrity</span>
+              <span class="kpi-label">Posture integrity · illustrative</span>
               <strong>99.94%</strong>
               <span class="kpi-meta">Zero drift</span>
             </div>
           </div>
           <div class="console-panels">
             <div class="chart-panel">
-              <div class="chart-title">Anomaly signal velocity</div>
-              <p class="chart-sub">Real-time entropy scoring · 60-minute window</p>
+              <div class="chart-title">Illustrative signal velocity</div>
+              <p class="chart-sub">Sample entropy scoring · 60-minute window</p>
               <svg class="chart-svg" viewBox="0 0 451 130" preserveAspectRatio="none" aria-hidden="true">
                 <defs>
                   <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
@@ -63,13 +63,13 @@
               </svg>
             </div>
             <div class="events-panel">
-              <div class="events-title">Contained events</div>
+              <div class="events-title">Illustrative events</div>
               <div class="events-list">
                 {% set events = [
                   ("Critical", "14s ago", "Unsigned kernel module blocked", "node-ch-fin-09"),
                   ("High", "2m ago", "QUIC beacon signature isolated", "gw-eu-edge-04"),
                   ("Medium", "7m ago", "Anomalous token replay denied", "idp-core-12"),
-                  ("Verified", "11m ago", "PQC key rotation completed", "vault-hsm-01")
+                  ("Sample", "11m ago", "PQC key rotation completed", "vault-hsm-01")
                 ] %}
                 {% for level, time, title, host in events %}
                 <div class="event-card">
