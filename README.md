@@ -1,11 +1,24 @@
-<!-- Nocthelm website installation and run instructions. -->
-# Nocthelm Website
+# Nocthelm
 
-A two-page Flask site built with Jinja templates, plain HTML, CSS, and a small amount of JavaScript.
+A two-page **Flask** website built with Jinja templates, HTML, CSS, and vanilla JavaScript.
 
-## Install and run on Windows PowerShell
+## Pages
 
-If PowerShell blocks virtualenv activation scripts, call the venv's Python directly — no activation needed:
+- `/` — Landing page
+- `/platform` — Platform overview page
+
+Includes client-side/server-side form validation on the briefing form with a confirmation state on submission (no data is stored or sent externally).
+
+## Tech Stack
+
+- **Backend:** Python, Flask, Jinja2
+- **Frontend:** HTML, CSS, JavaScript
+- **Production Server:** Gunicorn (configured for Linux via `requirements.txt`)
+- **Deployment:** Render Blueprint (`render.yaml`)
+
+## Run Locally
+
+### Windows (PowerShell)
 
 ```powershell
 python -m venv .venv
@@ -13,16 +26,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe app.py
 ```
 
-Alternatively, allow activation for the current PowerShell session only:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.venv\Scripts\activate
-pip install -r requirements.txt
-python app.py
-```
-
-## Install and run on macOS / Linux
+### macOS / Linux
 
 ```bash
 python -m venv .venv
@@ -31,15 +35,12 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Open `http://127.0.0.1:5000/` for the landing page and `http://127.0.0.1:5000/platform` for the platform page.
+Then open `http://127.0.0.1:5000/` and `http://127.0.0.1:5000/platform`.
 
-The briefing form validates input and displays a confirmation message on success; no data is stored or sent.
+## Deploy on Render
 
-## Put it online with Render (free)
+Connect this repository to Render using **New + → Blueprint**. Render reads `render.yaml`, installs `requirements.txt`, and serves the app with Gunicorn.
 
-1. Create a free account at `https://github.com` and push this folder to a new repository. `.venv` is ignored by `.gitignore`, so it will not be uploaded.
-2. Create a free account at `https://render.com` and choose **New + → Blueprint**.
-3. Connect your GitHub repository. Render reads `render.yaml`, installs `requirements.txt`, and starts the site with Gunicorn.
-4. Once the deploy finishes, share the generated `https://...onrender.com` URL for `/` and `/platform`.
+## License
 
-`render.yaml` uses `gunicorn`, which is installed only on Linux via the environment marker in `requirements.txt`, so local Windows installs stay unchanged.
+This project is licensed under the [MIT License](LICENSE).
